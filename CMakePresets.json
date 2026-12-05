@@ -1,0 +1,164 @@
+{
+  "version": 5,
+  "cmakeMinimumRequired": { "major": 3, "minor": 20 },
+
+  "configurePresets": [
+    {
+      "name": "linux-gnu12-vcpkg-mrc_square_q2_fm",
+      "displayName": "Linux (gnu12) + vcpkg (mrc_square_q2_fm)",
+      "generator": "Unix Makefiles",
+      "binaryDir": "${sourceDir}/build/linux-mrc_square_q2_fm",
+      "cacheVariables": {
+        "CMAKE_TOOLCHAIN_FILE": "$env{VCPKG_ROOT}/scripts/buildsystems/vcpkg.cmake",
+        "SELECT_SIM": "mrc_square_q2_fm"
+      }
+    },
+    {
+      "name": "linux-gnu12-vcpkg-mrc_square_q3_fm",
+      "displayName": "Linux (gnu12) + vcpkg (mrc_square_q3_fm)",
+      "generator": "Unix Makefiles",
+      "binaryDir": "${sourceDir}/build/linux-mrc_square_q3_fm",
+      "cacheVariables": {
+        "CMAKE_TOOLCHAIN_FILE": "$env{VCPKG_ROOT}/scripts/buildsystems/vcpkg.cmake",
+        "SELECT_SIM": "mrc_square_q3_fm"
+      }
+    },
+    {
+      "name": "linux-gnu12-vcpkg-mrc_dice_q3_afm",
+      "displayName": "Linux (gnu12) + vcpkg (mrc_dice_q3_afm)",
+      "generator": "Unix Makefiles",
+      "binaryDir": "${sourceDir}/build/linux-mrc_dice_q3_afm",
+      "cacheVariables": {
+        "CMAKE_TOOLCHAIN_FILE": "$env{VCPKG_ROOT}/scripts/buildsystems/vcpkg.cmake",
+        "SELECT_SIM": "mrc_dice_q3_afm"
+      }
+    },
+    {
+      "name": "linux-gnu12-vcpkg-j1j2_square_g_small",
+      "displayName": "Linux (gnu12) + vcpkg (j1j2_square_g_small)",
+      "generator": "Unix Makefiles",
+      "binaryDir": "${sourceDir}/build/linux-j1j2_square_g_small",
+      "cacheVariables": {
+        "CMAKE_TOOLCHAIN_FILE": "$env{VCPKG_ROOT}/scripts/buildsystems/vcpkg.cmake",
+        "SELECT_SIM": "j1j2_square_g_small"
+      }
+    },
+    {
+      "name": "linux-gnu12-vcpkg-j1j2_honeycomb_test",
+      "displayName": "Linux (gnu12) + vcpkg (j1j2_honeycomb_test)",
+      "generator": "Unix Makefiles",
+      "binaryDir": "${sourceDir}/build/linux-j1j2_honeycomb_test",
+      "cacheVariables": {
+        "CMAKE_TOOLCHAIN_FILE": "$env{VCPKG_ROOT}/scripts/buildsystems/vcpkg.cmake",
+        "SELECT_SIM": "j1j2_honeycomb_test"
+      }
+    },
+    {
+      "name": "linux-gnu12-vcpkg-j1j2_honeycomb_fbc",
+      "displayName": "Linux (gnu12) + vcpkg (j1j2_honeycomb_fbc)",
+      "generator": "Unix Makefiles",
+      "binaryDir": "${sourceDir}/build/linux-j1j2_honeycomb_fbc",
+      "cacheVariables": {
+        "CMAKE_TOOLCHAIN_FILE": "$env{VCPKG_ROOT}/scripts/buildsystems/vcpkg.cmake",
+        "SELECT_SIM": "j1j2_honeycomb_fbc"
+      }
+    },
+    {
+      "name": "linux-gnu12-vcpkg-j1j2_honeycomb_dESplit",
+      "displayName": "Linux (gnu12) + vcpkg (j1j2_honeycomb_dESplit)",
+      "generator": "Unix Makefiles",
+      "binaryDir": "${sourceDir}/build/linux-j1j2_honeycomb_dESplit",
+      "cacheVariables": {
+        "CMAKE_TOOLCHAIN_FILE": "$env{VCPKG_ROOT}/scripts/buildsystems/vcpkg.cmake",
+        "SELECT_SIM": "j1j2_honeycomb_dESplit"
+      }
+    },
+    {
+      "name": "linux-gnu12-vcpkg-j1j2_honeycomb_P",
+      "displayName": "Linux (gnu12) + vcpkg (j1j2_honeycomb_P)",
+      "generator": "Unix Makefiles",
+      "binaryDir": "${sourceDir}/build/linux-j1j2_honeycomb_P",
+      "cacheVariables": {
+        "CMAKE_TOOLCHAIN_FILE": "$env{VCPKG_ROOT}/scripts/buildsystems/vcpkg.cmake",
+        "SELECT_SIM": "j1j2_honeycomb_P"
+      }
+    },
+    {
+      "name": "linux-gnu12-vcpkg-mrc_dice_ising_afm",
+      "displayName": "Linux (gnu12) + vcpkg (mrc_dice_ising_afm)",
+      "generator": "Unix Makefiles",
+      "binaryDir": "${sourceDir}/build/linux-mrc_dice_ising_afm",
+      "cacheVariables": {
+        "CMAKE_TOOLCHAIN_FILE": "$env{VCPKG_ROOT}/scripts/buildsystems/vcpkg.cmake",
+        "SELECT_SIM": "mrc_dice_ising_afm"
+      }
+    },
+    {
+      "name": "linux-gnu12-vcpkg-mrc_square_ising_fm",
+      "displayName": "Linux (gnu12) + vcpkg (mrc_square_ising_fm)",
+      "generator": "Unix Makefiles",
+      "binaryDir": "${sourceDir}/build/linux-mrc_square_ising_fm",
+      "cacheVariables": {
+        "CMAKE_TOOLCHAIN_FILE": "$env{VCPKG_ROOT}/scripts/buildsystems/vcpkg.cmake",
+        "SELECT_SIM": "mrc_square_ising_fm"
+      }
+    },
+    {
+      "name": "linux-gnu12-vcpkg-glass_cubic_ising_gaussian",
+      "displayName": "Linux (gnu12) + vcpkg (glass_cubic_ising_gaussian)",
+      "generator": "Unix Makefiles",
+      "binaryDir": "${sourceDir}/build/linux-glass_cubic_ising_gaussian",
+      "cacheVariables": {
+        "CMAKE_TOOLCHAIN_FILE": "$env{VCPKG_ROOT}/scripts/buildsystems/vcpkg.cmake",
+        "SELECT_SIM": "glass_cubic_ising_gaussian"
+      }
+    }
+  ],
+
+  "buildPresets": [
+    {
+      "name": "build-linux-mrc_square_q2_fm",
+      "configurePreset": "linux-gnu12-vcpkg-mrc_square_q2_fm"
+    },
+    {
+      "name": "build-linux-mrc_square_q3_fm",
+      "configurePreset": "linux-gnu12-vcpkg-mrc_square_q3_fm"
+    },
+    {
+      "name": "build-linux-mrc_dice_q3_afm",
+      "configurePreset": "linux-gnu12-vcpkg-mrc_dice_q3_afm"
+    },
+    {
+      "name": "build-linux-j1j2_square_g_small",
+      "configurePreset": "linux-gnu12-vcpkg-j1j2_square_g_small"
+    },
+    {
+      "name": "build-linux-j1j2_honeycomb_test",
+      "configurePreset": "linux-gnu12-vcpkg-j1j2_honeycomb_test"
+    },
+    {
+      "name": "build-linux-j1j2_honeycomb_fbc",
+      "configurePreset": "linux-gnu12-vcpkg-j1j2_honeycomb_fbc"
+    },
+    {
+      "name": "build-linux-j1j2_honeycomb_dESplit",
+      "configurePreset": "linux-gnu12-vcpkg-j1j2_honeycomb_dESplit"
+    },
+    {
+      "name": "build-linux-j1j2_honeycomb_P",
+      "configurePreset": "linux-gnu12-vcpkg-j1j2_honeycomb_P"
+    },
+    {
+      "name": "build-linux-mrc_dice_ising_afm",
+      "configurePreset": "linux-gnu12-vcpkg-mrc_dice_ising_afm"
+    },
+    {
+      "name": "build-linux-mrc_square_ising_fm",
+      "configurePreset": "linux-gnu12-vcpkg-mrc_square_ising_fm"
+    },
+    {
+      "name": "build-linux-glass_cubic_ising_gaussian",
+      "configurePreset": "linux-gnu12-vcpkg-glass_cubic_ising_gaussian"
+    }
+  ]
+}

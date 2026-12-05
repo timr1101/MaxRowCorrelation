@@ -1,0 +1,15 @@
+# Ignored folders
+.vscode/
+build/
+data/
+figures/
+notes/
+results/
+vcpkg_installed/
+.venv/
+__pycache__/
+
+# Ignored files
+*.pdf
+*.pyc
+slurm-*.out

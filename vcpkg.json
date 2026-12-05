@@ -1,0 +1,13 @@
+{
+  "name": "max-row-correlation",
+  "version": "1.0.0",
+  "dependencies": [
+    "boost-headers",
+    { "name": "boost-random", "default-features": false },
+    "boost-dynamic-bitset",
+    { "name": "eigen3", "version>=": "3.4.0" },
+    "cnpy",
+    "zlib",
+    "fmt"
+  ]
+}

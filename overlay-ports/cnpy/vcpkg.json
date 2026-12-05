@@ -1,0 +1,10 @@
+{
+  "name": "cnpy",
+  "version": "0.0.20210729",
+  "description": "C++ library for reading/writing NumPy .npy & .npz files",
+  "homepage": "https://github.com/rogersce/cnpy",
+  "license": "MIT",
+  "dependencies": [
+    "zlib"
+  ]
+}
